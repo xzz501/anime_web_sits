@@ -82,6 +82,7 @@ file_put_contents('data.json',$jsdata);
     </div>
     <div class="popl_img" id="pupur">
       <?php
+      // استقبال البيانات من ملف
       $json_d=file_get_contents('data.json');
       $d=json_decode($json_d,true);
       $j=1;
