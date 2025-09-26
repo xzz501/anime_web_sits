@@ -1,4 +1,5 @@
 <?php
+// بداية الجلسة
 session_start();
 if (!$_SESSION['loggedin']){
   header("Location:index.php");
