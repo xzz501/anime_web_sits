@@ -22,6 +22,7 @@ if ($_SESSION['loggedin']){
    setcookie($br,"verot",time()+60*3,"/");
    $f=$t["whtch"];
    if ($f>=1000){
+    // تحديث الرقم على الصفحة الرئسية
     $f=substr($f,0,1)."K";
 }
     echo "views ".$f;
