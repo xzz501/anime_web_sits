@@ -65,15 +65,9 @@ file_put_contents('data.json',$jsdata);
          </ul>
          <form class="d-flex" style="" action="l.php" method="get">
         <input class="form-control me-3" type="text" placeholder="بحث" name="search">
-        <!-- <br><span style="color:red;font-size:10px;">
-    <?php 
-        // $a=$_SESSION['sear'];
-        // if($a){
-        //     echo $a;
-          
-        // }
-     ?>
-     </span> -->
+        
+    
+   
         <button class="btn btn-primary" type="submit">بحت</button>
       </form>
        </div>
