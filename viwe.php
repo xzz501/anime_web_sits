@@ -29,6 +29,7 @@ if ($_SESSION['loggedin']){
     
     }
     else{
+        // البحث عن مشاهدات انمي محدد
         $g=mysqli_query($con,"SELECT whtch FROM anime WHERE name='$na';");
         // 
         $t=mysqli_fetch_assoc($g);
