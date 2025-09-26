@@ -19,7 +19,7 @@ if ($_SESSION['loggedin']){
    // 
    $t=mysqli_fetch_assoc($g);
    mysqli_close($con);
-   setcookie($br,"verot",time()+60*2,"/");
+   setcookie($br,"verot",time()+60*3,"/");
    $f=$t["whtch"];
    if ($f>=1000){
     $f=substr($f,0,1)."K";
