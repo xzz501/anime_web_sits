@@ -588,7 +588,7 @@ file_put_contents('data.json',$jsdata);
 });
    $('.cent').click(function(){
      
-    
+    // التحقق من مشاهدة الانمي
      
      var n=$(this).parent().find('.shadow p').text();
      var f=$(this).parent().find('.shadow1').attr('id');
