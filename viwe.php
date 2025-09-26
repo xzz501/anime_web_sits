@@ -7,11 +7,11 @@ if(mysqli_connect_error())
  
      
 if ($_SESSION['loggedin']){
+    // استقبال اسم الانمي 
     $na=$_GET['text'];
     $br=$_GET['name'];
     if(!isset($_COOKIE[$br])){
-    // $g=mysqli_query($con,"SELECT whtch FROM anime WHERE name='$na';");
-    // $g++;
+
     
     mysqli_query($con,"UPDATE anime SET whtch=whtch + 1 WHERE name='$na';");
     $g=mysqli_query($con,"SELECT whtch FROM anime WHERE name='$na';");
