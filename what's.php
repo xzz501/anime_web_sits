@@ -98,6 +98,7 @@ file_put_contents('data.json',$jsdata);
           }else{
           $co='blue';
           }
+          // التحقق من نوع الانمي
       if($rr['whtch']>=1000)
       {
         $e=substr($e,0,1)."K";
