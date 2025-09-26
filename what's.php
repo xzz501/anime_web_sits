@@ -139,7 +139,7 @@ file_put_contents('data.json',$jsdata);
       </div>
       <h2><a href="" id='all_img'>عرض الكل</a></h2>
       </div>
-      <div style="width: 100%; margin: 10px">
+      <div style="width: 100%; margin: 9px">
         <hr>
       </div>
       <div class="popl_img" id="live">
@@ -202,7 +202,7 @@ file_put_contents('data.json',$jsdata);
       </div>
       <h2 onclick="alkl()"><a onclick="alkl()">عرض الكل</a></h2>
       </div>
-      <div style="width: 100%; margin: 10px">
+      <div style="width: 100%; margin: 9px">
         <hr>
       </div>
       <div class="popl_img">
@@ -259,7 +259,7 @@ file_put_contents('data.json',$jsdata);
         <h1><strong>مواضيع اخرى</strong></h1>
         
       </div>
-      <div style="width: 100%; margin: 10px">
+      <div style="width: 100%; margin: 9px">
         <hr>
       </div>
       <div class="sl">
@@ -550,6 +550,7 @@ file_put_contents('data.json',$jsdata);
       }
      
     });
+    // دالة التبديل بين الانواع
       $('#p1').click(function(){
         $(this).css('background-color','blue');
           $('#p2').css('background-color','black');
