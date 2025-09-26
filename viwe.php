@@ -10,6 +10,7 @@ if ($_SESSION['loggedin']){
     // استقبال اسم الانمي 
     $na=$_GET['text'];
     $br=$_GET['name'];
+    // التحقق من الدخول 
     if(!isset($_COOKIE[$br])){
 
     
