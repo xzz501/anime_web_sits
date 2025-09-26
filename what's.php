@@ -38,7 +38,7 @@ file_put_contents('data.json',$jsdata);
     <nav class="navbar navbar-expand-sm bg-dark navbar-dark" style="position: sticky;top:0;z-index: 1000">
         <div class="container-fluid">
           <a class="navbar-brand" href="#">
-            <img src="logo.jpg" alt="Avatar Logo" style="width:40px;" class="rounded-pill">
+            <img src="logo.jpg" alt="Avatar Logo" style="width:45px;" class="rounded-pill">
           </a>
            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
          <span class="navbar-toggler-icon"></span>
