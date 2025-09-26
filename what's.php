@@ -77,7 +77,7 @@ file_put_contents('data.json',$jsdata);
     <div class="all">
        <h1 id="h1">الاكثر شهره</h1>
     </div>
-    <div style="width: 100%; margin: 10px">
+    <div style="width: 100%; margin: 9px">
       <hr>
     </div>
     <div class="popl_img" id="pupur">
