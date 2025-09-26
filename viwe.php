@@ -13,7 +13,7 @@ if ($_SESSION['loggedin']){
     // التحقق من الدخول 
     if(!isset($_COOKIE[$br])){
 
-    
+// زيادة المشاهدات
     mysqli_query($con,"UPDATE anime SET whtch=whtch + 1 WHERE name='$na';");
     $g=mysqli_query($con,"SELECT whtch FROM anime WHERE name='$na';");
    // 
