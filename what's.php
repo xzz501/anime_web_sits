@@ -14,6 +14,7 @@ $r=mysqli_query($con,"SELECT * FROM anime ");
         while($rr= mysqli_fetch_array($r)) {
           $data[$rr['id']]=$rr;
         }
+// تسجيل البيانات في ملف 
 $jsdata=json_encode($data,JSON_UNESCAPED_UNICODE);
 file_put_contents('data.json',$jsdata);
 ?>
