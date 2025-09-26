@@ -4,10 +4,12 @@ session_start();
 if (!$_SESSION['loggedin']){
   header("Location:index.php");
 }
+// الاتصال بقاعدة البيانات
 $con=mysqli_connect('localhost','root','','animes');
 if(mysqli_connect_error())
  echo "error";
 $data=array();
+// سحب البيانات من قاعدة البيانات
 $r=mysqli_query($con,"SELECT * FROM anime ");
         while($rr= mysqli_fetch_array($r)) {
           $data[$rr['id']]=$rr;
