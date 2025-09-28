@@ -1,16 +1,20 @@
 <?php
+// بداية الجلسة
 session_start();
 if (!$_SESSION['loggedin']){
   header("Location:index.php");
 }
+// الاتصال بقاعدة البيانات
 $con=mysqli_connect('localhost','root','','animes');
 if(mysqli_connect_error())
  echo "error";
 $data=array();
+// سحب البيانات من قاعدة البيانات
 $r=mysqli_query($con,"SELECT * FROM anime ");
         while($rr= mysqli_fetch_array($r)) {
           $data[$rr['id']]=$rr;
         }
+// تسجيل البيانات في ملف 
 $jsdata=json_encode($data,JSON_UNESCAPED_UNICODE);
 file_put_contents('data.json',$jsdata);
 ?>
@@ -34,7 +38,7 @@ file_put_contents('data.json',$jsdata);
     <nav class="navbar navbar-expand-sm bg-dark navbar-dark" style="position: sticky;top:0;z-index: 1000">
         <div class="container-fluid">
           <a class="navbar-brand" href="#">
-            <img src="logo.jpg" alt="Avatar Logo" style="width:40px;" class="rounded-pill">
+            <img src="logo.jpg" alt="Avatar Logo" style="width:45px;" class="rounded-pill">
           </a>
            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
          <span class="navbar-toggler-icon"></span>
@@ -61,15 +65,9 @@ file_put_contents('data.json',$jsdata);
          </ul>
          <form class="d-flex" style="" action="l.php" method="get">
         <input class="form-control me-3" type="text" placeholder="بحث" name="search">
-        <!-- <br><span style="color:red;font-size:10px;">
-    <?php 
-        // $a=$_SESSION['sear'];
-        // if($a){
-        //     echo $a;
-          
-        // }
-     ?>
-     </span> -->
+        
+    
+   
         <button class="btn btn-primary" type="submit">بحت</button>
       </form>
        </div>
@@ -79,11 +77,12 @@ file_put_contents('data.json',$jsdata);
     <div class="all">
        <h1 id="h1">الاكثر شهره</h1>
     </div>
-    <div style="width: 100%; margin: 10px">
+    <div style="width: 100%; margin: 9px">
       <hr>
     </div>
     <div class="popl_img" id="pupur">
       <?php
+      // استقبال البيانات من ملف
       $json_d=file_get_contents('data.json');
       $d=json_decode($json_d,true);
       $j=1;
@@ -99,6 +98,7 @@ file_put_contents('data.json',$jsdata);
           }else{
           $co='blue';
           }
+          // التحقق من نوع الانمي
       if($rr['whtch']>=1000)
       {
         $e=substr($e,0,1)."K";
@@ -139,7 +139,7 @@ file_put_contents('data.json',$jsdata);
       </div>
       <h2><a href="" id='all_img'>عرض الكل</a></h2>
       </div>
-      <div style="width: 100%; margin: 10px">
+      <div style="width: 100%; margin: 9px">
         <hr>
       </div>
       <div class="popl_img" id="live">
@@ -202,7 +202,7 @@ file_put_contents('data.json',$jsdata);
       </div>
       <h2 onclick="alkl()"><a onclick="alkl()">عرض الكل</a></h2>
       </div>
-      <div style="width: 100%; margin: 10px">
+      <div style="width: 100%; margin: 9px">
         <hr>
       </div>
       <div class="popl_img">
@@ -259,7 +259,7 @@ file_put_contents('data.json',$jsdata);
         <h1><strong>مواضيع اخرى</strong></h1>
         
       </div>
-      <div style="width: 100%; margin: 10px">
+      <div style="width: 100%; margin: 9px">
         <hr>
       </div>
       <div class="sl">
@@ -550,6 +550,7 @@ file_put_contents('data.json',$jsdata);
       }
      
     });
+    // دالة التبديل بين الانواع
       $('#p1').click(function(){
         $(this).css('background-color','blue');
           $('#p2').css('background-color','black');
@@ -587,7 +588,7 @@ file_put_contents('data.json',$jsdata);
 });
    $('.cent').click(function(){
      
-    
+    // التحقق من مشاهدة الانمي
      
      var n=$(this).parent().find('.shadow p').text();
      var f=$(this).parent().find('.shadow1').attr('id');
